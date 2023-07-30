@@ -5,7 +5,7 @@
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/bbb99c05-f77a-412d-b481-a5b3e38b1abb)
 
 # Run
-Execute `dotnet run`
+- Execute `dotnet run`
 
 # Compile
 1. Execute `dotnet publish -c Release -r win-x64 --self-contained true`<br>
