@@ -15,7 +15,8 @@ Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot t
   <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/94ff16e9-346a-4935-b2b9-543fb6aee09d"/><br>
   <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/9641a481-e86d-49ab-ba82-4f7914cf0a1d"/>
 
-##### 3. Get your bot token and place it in the `config.json` file
+##### 3. Get your bot token and place it in `config.json` file under [`"discord_bot_token"`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Config#discord_bot_token---your-bot-token) label
+##### 4. Get your Discord ID and place it in `config.json` file under [`"hoster_discord_id"`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Config#hoster_discord_id---your-discord-id-needed-so-you-and-only-you-could-execute-admin-commands-how-to-get) label
 ##### 4. Launch the bot
   - ##### **Windows:**
     - Simply run **Character-Engine-Discord.exe** file (you can launch it from the terminal too)
