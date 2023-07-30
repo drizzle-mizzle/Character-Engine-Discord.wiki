@@ -4,7 +4,7 @@
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/bbb99c05-f77a-412d-b481-a5b3e38b1abb)
 3. Execute `dotnet run`
 
-# Complie
+# Compile
 1. Install [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download)
 2. Clone the repo
 3. Go to the project directory<br>
