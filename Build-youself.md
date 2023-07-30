@@ -1,20 +1,20 @@
-# Run
-1. Install [.NET 7 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) (not SDK, you won't need it)
-2. Go to the project directory<br>
-  ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/bbb99c05-f77a-412d-b481-a5b3e38b1abb)
-3. Execute `dotnet run`
-
-# Compile
-1. Install [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download)
+# Prerequirements
+1. Install [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download) and [.NET 7 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 2. Clone the repo
 3. Go to the project directory<br>
-4. Execute `dotnet publish .\Character-Engine-Discord.csproj -c Release -r win-x64 --self-contained true`<br>
+  ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/bbb99c05-f77a-412d-b481-a5b3e38b1abb)
+
+# Run
+Execute `dotnet run`
+
+# Compile
+1. Execute `dotnet publish -c Release -r win-x64 --self-contained true`<br>
   If you use Linux or macOS, change `win-x64` to `linux-x64` or `osx-x64` accordingly;<br>
   If you use 32bit system, you can change `-x64` to `-x86`, but I can't guarantee it will work, you're on your own here<br><br>
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/6fad92b2-3cde-4406-ae0c-3dd2e84f7d8a)
 
-5. Go to the `Character-Engine-Discord\bin\Release\net7.0\[win|linux|osx]-x64`
-6. Your built application will lay **in the `publish` folder** ready to work.
+2. Go to the `Character-Engine-Discord\bin\Release\net7.0\[win|linux|osx]-x64`
+3. Your built application will lay **in the `publish` folder** ready to work.
 
 #
 
