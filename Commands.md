@@ -19,13 +19,17 @@
 
 ## 🎲 `/update-character` Commands
 ###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
-##### `
-##### `
-##### `
-##### `
-##### `
-##### `
-
+##### `delay` - set time in seconds that character will wait before responding, default value is `1`, and `5` if responding to another character
+##### `messages-format` - change messages format
+##### `quotes` - enable or disalbe "quotes" that contain the text of user message that character is responding on
+##### `api` - change API, not available for CharacterAI
+##### `cai-history-id` - change current CharacterAI history
+##### `call-refix` - change call prefix
+##### `frequency-penalty` - number between -2.0 and 2.0; positive values penalize new tokens based on their existing frequency in the text so far, decreasing the model's likelihood to repeat the same line verbatim, default value is `0.9`, available only for OpenAI integrations
+##### `presence-penalty` - number between -2.0 and 2.0; positive values penalize new tokens based on whether they appear in the text so far, increasing the model's likelihood to talk about new topics, default value is `0.9`, available only for OpenAI integrations 
+##### `jailbreak-prompt` - change jailbreak prompt
+##### `max-tokens` - change length of character responses, default value is `200`, available only for OpenAI integrations 
+##### `temperature` - the creativity of the answer; lower value - the answers are more logical, but less creative; higher value - the answers are more creative, but less logical, default value is `1.05`, available only for OpenAI integrations 
 
 ## 🎲 Other 'per-server' Commands
 ###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
