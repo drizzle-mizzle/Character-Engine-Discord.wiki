@@ -1,3 +1,10 @@
+# Get CharacterAI user auth token
+1. Go to the [site](https://beta.character.ai/)
+2. Open [DevTools](https://www.google.com/search?q=how+to+open+dev+tools+chrome)
+3. Go to: Application > Local storage > beta.character.ai or plus.character.ai
+4. Copy value of `char_token`<br>
+  ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/d08f805a-e094-4861-a281-b49a6701ff0f)
+
 # Make two character talk to each other
 Just cast the [`hunt-user`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#hunt-user---make-character-respond-on-the-messages-of-certain-user-or-another-character) command on both and make one character say something with [`say`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#say---make-some-character-say-a-thing) command, and the second one will respond on this message
 
