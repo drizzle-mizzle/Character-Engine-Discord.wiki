@@ -40,12 +40,12 @@
 ##### `say` - make some character say a thing
 ##### `hunt-user` - make character respond on the messages of certain user (or another character)
 ##### `stop-hunt-user` - as it says
-##### `set-default-messages-format` - change messages format used for all new characters on this server by default;
-##### `set-random-reply-chance` - make random character from this channel respond on the messages with certain chance;
-##### `set-server-cai-user-token` - change cAI user token for this server;
-##### `set-server-openai-api-token` - change OpenAI API token for this server;
-##### `set-default-messages-format` - change messages format used for all new characters on this server by default;
-##### `set-swipes-remove-delay` - set time after that swipe reaction buttons will be removed from the message;
+##### `set-default-messages-format` - change messages format used for all new characters on this server by default
+##### `set-random-reply-chance` - make random character from this channel respond on the messages with certain chance
+##### `set-server-cai-user-token` - change cAI user token for this server, [how to get](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides#get-characterai-user-auth-token)
+##### `set-server-openai-api-token` - change OpenAI API token for this server
+##### `set-default-messages-format` - change messages format used for all new characters on this server by default
+##### `set-swipes-remove-delay` - set time after that swipe reaction buttons will be removed from the message
 
 ## 🎲 `/admin` Commands
 ###### ⚡Available only for the user whos ID is placed in the config file under `"hoster_discord_id"` label
@@ -55,7 +55,7 @@
 ##### `shout-out` - send message in each channel where bot have sent messages before
 ##### `leave-all-servers` - as it says
 ##### `shutdown` - kill the bot
-##### `set-game` - set game status;
+##### `set-game` - set game status
 ##### `set-status` - set presence status
 ##### `ping` - pong
 
