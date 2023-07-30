@@ -58,3 +58,7 @@
 ##### `set-game` - set game status;
 ##### `set-status` - set presence status
 ##### `ping` - pong
+
+## 🎲 `/help` Commands
+##### `how-to-use`
+##### `messages-format
