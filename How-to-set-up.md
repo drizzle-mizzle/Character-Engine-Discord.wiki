@@ -21,14 +21,15 @@ Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot t
   - ##### **Windows:**
     - Simply run **Character-Engine-Discord.exe** file (you can launch it from the terminal too)
   - ##### **Linux:**
-    - Install [dependencies](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix) (for Debian-like distros: `sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`);
+    - [⚠ Needed only if you want to use c.ai] Install [dependencies](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix) (for Debian-like distros: `sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`);
     - `cd` to the project folder;
     - Execute `chmod 777 ./Character-Engine-Discord`;
     - Run it with `./Character-Engine-Discord`
   - ##### **WSL (Windows Subsystem for Linux) for those who have problems launching it on Windows and have zero Linux experience:**
     - See [How to Install Ubuntu on WSL2 on Windows](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-10#1-overview);
     - In Windows, unzip bot archive in any convenient directory. I'll use `C:\` root directory for example;
-    - Open WSL Ubuntu. Execute `sudo apt update && sudo apt upgrade && sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`;
+    - Open WSL Ubuntu. 
+    - [⚠ Needed only if you want to use c.ai] Execute `sudo apt update && sudo apt upgrade && sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`;
     - Move to the bot directory: `cd /mnt/c/Character-Engine-Discord-x64` - `/mnt/c/` stands for the **C volume** as a mounted drive and `Character-Engine-Discord-x64` - for the folder that contains all the bot files;
     - Execute `chmod 777 ./Character-Engine-Discord`;
     - Run it with `./Character-Engine-Discord`
