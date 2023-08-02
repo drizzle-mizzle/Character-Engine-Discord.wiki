@@ -17,7 +17,7 @@
 ##### `messages-format` - show current messages format for whole server or certain character
 ##### `jailbreak-prompt` - show current jailbreak prompts for certain character
 
-## 🎲 `/update-character` Commands
+## 🎲 `/update` Commands
 ###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
 ##### `delay` - set time in seconds that character will wait before responding, default value is `1`, and `5` if responding to another character
 ##### `messages-format` - change messages format
