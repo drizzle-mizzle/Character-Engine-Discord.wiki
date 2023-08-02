@@ -60,5 +60,5 @@
 ##### `ping` - pong
 
 ## 🎲 `/help` Commands
-##### `how-to-use`
-##### `messages-format
+##### `help-how-to-use`
+##### `help-messages-format`
