@@ -12,16 +12,19 @@
 ##### `characters` - show all characters in this channel
 ##### `info` - show info about certain character
 ##### `cai-history-id` - get ID of the current history, available only for CharacterAI integrations
-##### `history` - show last 15 messages with a character, not available for CharacterAI
+##### `history` - show last 30 messages with a character, not available for CharacterAI
 ##### `last-request-cost` - check how many tokens was used for the last OpenAI request
-##### `messages-format` - show current messages format for whole server or certain character
-##### `jailbreak-prompt` - show current jailbreak prompts for certain character
+##### `messages-format` - show current messages format for the whole server or certain character
+##### `jailbreak-prompt` - show current jailbreak prompts for the whole server or certain character
 
 ## 🎲 `/update` Commands
 ###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
+##### `avatar` - set character avatar
+##### `name` - set character name
 ##### `delay` - set time in seconds that character will wait before responding, default value is `1`, and `5` if responding to another character
 ##### `messages-format` - change messages format
 ##### `quotes` - enable or disalbe "quotes" that contain the text of user message that character is responding on
+##### `swipes` - enable or disalbe arrow reaction-buttons
 ##### `api` - change API, not available for CharacterAI
 ##### `cai-history-id` - change current CharacterAI history
 ##### `call-refix` - change call prefix
@@ -41,9 +44,12 @@
 ##### `hunt-user` - make character respond on the messages of certain user (or another character)
 ##### `stop-hunt-user` - as it says
 ##### `set-default-messages-format` - change messages format used for all new characters on this server by default
+##### `set-default-jailbreak-prompt` - change jailbreak prompt used for all new characters on this server by default
 ##### `set-random-reply-chance` - make random character from this channel respond on the messages with certain chance
 ##### `set-server-cai-user-token` - change cAI user token for this server, [how to get](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides#get-characterai-user-auth-token)
+##### `drop-server-cai-user-token` - use owner's cAI user token
 ##### `set-server-openai-api-token` - change OpenAI API token for this server
+##### `drop-server-openai-api-token` - use owner's OpenAI API token
 ##### `set-default-messages-format` - change messages format used for all new characters on this server by default
 ##### `set-swipes-remove-delay` - set time after that swipe reaction buttons will be removed from the message
 
