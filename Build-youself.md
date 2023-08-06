@@ -5,10 +5,11 @@
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/bbb99c05-f77a-412d-b481-a5b3e38b1abb)
 
 # Build and run
-1. Execute `dotnet build Character-Engine-Discord.csproj`
-1. Execute `dotnet run Character-Engine-Discord.csproj`
+1. Execute `git pull` to make sure you have all the latest updates
+2. Execute `dotnet build Character-Engine-Discord.csproj` to build or re-build the application
+3. Execute `dotnet run Character-Engine-Discord.csproj` to run the application
 
-# Compile and publish
+# Compile and publish - ignore that part if you don't know you would need it
 1. Execute `dotnet publish -c Release -r win-x64 --self-contained true`<br>
   - ###### If you use Linux or macOS, change `win-x64` to `linux-x64` or `osx-x64` accordingly;<br>
   - ###### If you use 32bit system, you can change `-x64` to `-x86`, but I can't guarantee it will work, you're on your own here<br><br>
