@@ -2,7 +2,7 @@
 Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot to your server
 
 ### Option 2 - Host by yourself
-##### 1. [Build the application](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Build-youself)
+##### 1. Download and Build the application as it described [here](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Build-youself) (but don't **run** it before you will complete all the following steps)
 
 ##### 2. Create a new Discord application (you can easily find the guides on the internet, so I won't focus on this part here)
   - Enable **Message Content Intent**
