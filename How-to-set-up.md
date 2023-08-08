@@ -39,6 +39,6 @@ Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot t
   - If you want to spawn character by its ID, set `set-with-id` parameter to `True` ([how to get an ID](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides#get-character-id))<br>
 
 ##### 7. Talk with the character
-    <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/f4d20784-33c5-4fe9-859e-4db1062bb928"/>
+  <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/f4d20784-33c5-4fe9-859e-4db1062bb928"/>
 
 ##### 8. Read [wiki/Commands](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands) and [wiki/Important-Notes-and-Additional-Guides](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides)
