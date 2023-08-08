@@ -7,12 +7,12 @@ Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot t
 ##### 2. Create a new Discord application (you can easily find the guides on the internet, so I won't focus on this part here)
   - Enable **Message Content Intent**
 
-  <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/762d61fc-798b-47cb-a5bc-d86bc4aac8d9"/>
+    <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/762d61fc-798b-47cb-a5bc-d86bc4aac8d9"/>
 
   - Required bot permissions:
 
-  <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/94ff16e9-346a-4935-b2b9-543fb6aee09d"/><br>
-  <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/9641a481-e86d-49ab-ba82-4f7914cf0a1d"/>
+    <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/94ff16e9-346a-4935-b2b9-543fb6aee09d"/><br>
+    <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/9641a481-e86d-49ab-ba82-4f7914cf0a1d"/>
 
 ##### 3. Get your bot token and place it in `config.json` file under [`"discord_bot_token"`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Config#discord_bot_token---your-bot-token) label
 ##### 4. Get your Discord ID and place it in `config.json` file under [`"hoster_discord_id"`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Config#hoster_discord_id---your-discord-id-needed-so-you-and-only-you-could-execute-admin-commands-how-to-get) label
@@ -34,11 +34,11 @@ Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot t
     - Run it with `./Character-Engine-Discord`
 ##### 6. Spawn the character
   - Execute [spawn command](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#-spawn-commands) and provide any filters that you need:<br>
-  <img width="580" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/2bb01ea3-4856-4348-8cd5-6c215bd696ed"/>
+    <img width="580" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/2bb01ea3-4856-4348-8cd5-6c215bd696ed"/>
 
   - If you want to spawn character by its ID, set `set-with-id` parameter to `True` ([how to get an ID](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides#get-character-id))<br>
 
 ##### 7. Talk with the character
-  <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/f4d20784-33c5-4fe9-859e-4db1062bb928"/>
+    <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/f4d20784-33c5-4fe9-859e-4db1062bb928"/>
 
 ##### 8. Read [wiki/Commands](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands) and [wiki/Important-Notes-and-Additional-Guides](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides)
