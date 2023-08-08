@@ -5,6 +5,13 @@
 4. Copy string from `value` in `char_token`<br>
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/d08f805a-e094-4861-a281-b49a6701ff0f)
 
+# Get character ID
+- CharacterAI:<br>
+  ![image](https://user-images.githubusercontent.com/55811932/208032897-71a459f4-4db3-47b0-a042-d772a3f0c01b.png)
+
+- CharacterHub:<br>
+  ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/1627b0d7-aa9c-4549-b5d4-d970775b76d6)
+
 # Make two character talk to each other
 Just cast the [`hunt-user`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#hunt-user---make-character-respond-on-the-messages-of-certain-user-or-another-character) command on both and make one character say something with [`say`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#say---make-some-character-say-a-thing) command, and the second one will respond on this message
 
