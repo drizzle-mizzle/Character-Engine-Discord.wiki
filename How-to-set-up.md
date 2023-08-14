@@ -17,13 +17,14 @@ Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot t
 ##### 3. Get your bot token and place it in `config.json` file under [`"discord_bot_token"`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Config#discord_bot_token---your-bot-token) label
 ##### 4. Get your Discord ID and place it in `config.json` file under [`"hoster_discord_id"`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Config#hoster_discord_id---your-discord-id-needed-so-you-and-only-you-could-execute-admin-commands-how-to-get) label
 ##### 5. Build and Run the application as it described [here](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Build-youself)
-##### 6. Spawn the character
+##### 6. If you want to use CharacterAI, first get your user auth token as it described [here](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides#get-characterai-user-auth-token) and either place it in the config file and relaunch the bot, or use `/set-server-cai-user-token` command. Same goes for OpenAI and any other API that is (or will be soon) supported.
+##### 7. Spawn the character
   - Execute [spawn command](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#-spawn-commands) and provide any filters that you need:<br>
     <img width="580" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/2bb01ea3-4856-4348-8cd5-6c215bd696ed"/>
 
   - If you want to spawn character by its ID, set `set-with-id` parameter to `True` ([how to get an ID](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides#get-character-id))<br>
 
-##### 7. Talk with the character
+##### 8. Talk with the character
   <img width="540" src="https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/f4d20784-33c5-4fe9-859e-4db1062bb928"/>
 
-##### 8. Read [wiki/Commands](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands) and [wiki/Important-Notes-and-Additional-Guides](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides)
+##### 9. Read [wiki/Commands](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands) and [wiki/Important-Notes-and-Additional-Guides](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Important-Notes-and-Additional-Guides) (!!!)
