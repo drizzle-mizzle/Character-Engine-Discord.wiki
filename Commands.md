@@ -1,3 +1,5 @@
+## [ May be a little outdated due to frequent updates ]
+
 ## 🎲 `/spawn` Commands
 ###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
 ##### `cai-character` - spawn character from CharacterAI
