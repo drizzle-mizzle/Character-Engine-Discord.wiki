@@ -1,6 +1,6 @@
 # Get CharacterAI user auth token
-1. Go to the [site](https://character.ai/) and login into your account.
-2. Open [DevTools](https://www.google.com/search?q=how+to+open+dev+tools+chrome)/
+1. Go to the [site](https://character.ai/) and login into your account
+2. Open [DevTools](https://www.google.com/search?q=how+to+open+dev+tools+chrome)
 3. Go to Application -> Local storage -> beta.character.ai or plus.character.ai/
 4. Copy string from `value` in `char_token` field<br>
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/d08f805a-e094-4861-a281-b49a6701ff0f)
