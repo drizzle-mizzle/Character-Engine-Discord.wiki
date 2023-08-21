@@ -27,5 +27,5 @@ Steps:
   4. Open it and look at the adress bar of your browser. You will see a link to the chat with a character and id of the *current history*, it will be right after `hist=...` part:<br>
     ![image](https://github.com/drizzle-mizzle/CharacterAI-Discord-Bot/assets/55811932/822e1152-f502-4fe9-a5b3-68a4088200f1)
   5. Copy its value (after `=`) and open Discord.
-  6. Call [`/update-character cai-history-id`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#cai-history-id---change-current-characterai-history) command and specify the value as argument.
+  6. Call [`/update cai-history-id`](https://github.com/drizzle-mizzle/Character-Engine-Discord/wiki/Commands#cai-history-id---change-current-characterai-history) command and specify the value as argument.
   7. That's it. Now all your subsequent messages will be sent to this chat.
