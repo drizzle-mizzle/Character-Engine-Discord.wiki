@@ -1,5 +1,5 @@
 # Prerequirements
-1. Install [git](https://www.google.com/search?q=how+to+install+git) or [GitHub Desktop](https://desktop.github.com/), [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download) and [.NET 7 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+1. Install [git](https://www.google.com/search?q=how+to+install+git) or [GitHub Desktop](https://desktop.github.com/) and [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download) 
 2. Clone the repo `git clone https://github.com/drizzle-mizzle/Character-Engine-Discord.git`
 3. Go to the project directory<br>
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/bbb99c05-f77a-412d-b481-a5b3e38b1abb)
