@@ -1,5 +1,6 @@
-##### `help`
-##### `help-messages-format`
+## 🎲 Basic
+##### `help` - info
+##### `help-messages-format` - info about messages format
 ##### `ping` - pong
 
 ## 🎲 `/spawn` Commands
