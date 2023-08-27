@@ -1,7 +1,12 @@
 ### Option 1
-Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot to your server
+Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot to your server.
+<h2>
 
 ### Option 2 - Host by yourself
+#### Foreword
+Even though this guide is very straightforward and doesn't require you to have programming experience, you still must have at least above-average PC-user skills to undestand some parts of it.<br>
+**At least, make sure you know [how to work with JSON files](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON#no_really_what_is_json) and [Windows Terminal](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701) or [Linux Terminal](https://stackoverflow.com/a/27843605/17379773)**
+⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡
 ##### 1. [Download](https://docs.github.com/ru/repositories/creating-and-managing-repositories/cloning-a-repository#cloning-a-repository) and unzip the application
 
 ##### 2. Create a new "Discord Application" (you can easily find the guides on the internet, so I won't focus on this part here)
