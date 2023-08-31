@@ -1,7 +1,7 @@
 ##### `"db_file_name"` - Name of the database file located in `storage` folder.
 ##### `"db_connection_string"` - If specified, will override the setting above; change only if you know what you're doing.
 ##### `"db_enable_logging"` - Log all SQL queries.
-##### `"no_permission_file"` - Name of the gif or image file located in `storage` folder that will be displayed when user without manager role will to execute command; set with `null` to disable.
+##### `"no_permission_file"` - Name of the gif or image file located in `storage` folder that will be displayed when user without manager role will to try execute command; set with `null` to disable.
 ##### `"discord_bot_token"` - Your bot token.
 ##### `"discord_bot_manager_role"` - The name of role that will be created on guild join; it will allow users to execute some commands.
 ##### `"hoster_discord_id"` - Your discord ID, needed so you and only you could execute admin commands; [how to get](https://www.androidpolice.com/how-to-find-discord-id).
