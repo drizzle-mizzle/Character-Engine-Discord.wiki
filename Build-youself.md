@@ -7,7 +7,7 @@
 # Build and run
 1. Execute `git pull` to make sure you have all the latest updates
 2. Execute `dotnet build Character-Engine-Discord.csproj` to build or re-build the application<br>
-  2.1 **[Needed only if you want to use CharacterAI]** Install [Puppeteer dependencies](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix) (for Debian-like distros: `sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`)
+  2.1 **[Needed only if you want to use CharacterAI on Linux machine]** Install [Puppeteer dependencies](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix) (for Debian-like distros: `sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`)
 3. Execute `dotnet run Character-Engine-Discord.csproj` to run the application
 
 # Compile and publish - ignore that part if you don't know why you would need it
