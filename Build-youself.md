@@ -11,9 +11,9 @@
 3. Execute `dotnet run Character-Engine-Discord.csproj` to run the application
 
 # Compile and publish (this part can be ignored as bot can work in run mode without any problems)
-1. Execute `dotnet publish Character-Engine-Discord.csproj -c Release -r win-x64 --self-contained true`<br>
-  - ###### If you use Linux or macOS, change `win-x64` to `linux-x64` or `osx-x64` accordingly;<br>
-  - ###### If you use 32bit system, you can change `-x64` to `-x86`, but I can't guarantee it will work, you're on your own here<br><br>
+1. Execute `dotnet publish Character-Engine-Discord.csproj -c Release -r linux-x64 --self-contained false`<br>
+  - ###### If you use Windows or macOS, change `linux-x64` to `win-x64` or `osx-x64` accordingly;<br>
+  - ###### If you use 32bit system, you can change `-x64` to `-x86`, but I can't guarantee it will work flawlessly, you're on your own here<br><br>
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/6fad92b2-3cde-4406-ae0c-3dd2e84f7d8a)
 
 2. Go to the `Character-Engine-Discord\bin\Release\net7.0\[win|linux|osx]-x64`
