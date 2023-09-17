@@ -10,8 +10,8 @@
   2.1 **[Needed only if you want to use CharacterAI on Linux machine]** Install [Puppeteer dependencies](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix) (for Debian-like distros: `sudo apt install libgtk-3-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2`)
 3. Execute `dotnet run Character-Engine-Discord.csproj` to run the application
 
-# Compile and publish - ignore that part if you don't know why you would need it
-1. Execute `dotnet publish -c Release -r win-x64 --self-contained true`<br>
+# Compile and publish (this part can be ignored as bot can work in run mode without any problems)
+1. Execute `dotnet publish Character-Engine-Discord.csproj -c Release -r win-x64 --self-contained true`<br>
   - ###### If you use Linux or macOS, change `win-x64` to `linux-x64` or `osx-x64` accordingly;<br>
   - ###### If you use 32bit system, you can change `-x64` to `-x86`, but I can't guarantee it will work, you're on your own here<br><br>
   ![image](https://github.com/drizzle-mizzle/Character-Engine-Discord/assets/55811932/6fad92b2-3cde-4406-ae0c-3dd2e84f7d8a)
