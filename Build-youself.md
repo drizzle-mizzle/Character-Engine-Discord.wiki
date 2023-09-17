@@ -24,7 +24,7 @@
 - You may want to add `-p:PublishSingleFile=true` parameter to the publish command, so you could get a pretty little binary file instead of the .dll mess:
 
 ```powershell
-dotnet publish .\Character-Engine-Discord.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish Character-Engine-Discord.csproj -c Release -r linux-x64 --self-contained false -p:PublishSingleFile=true
 ```
 - But you will have to manually copy `config.json` file and `storage` folder from `[win|linux|osx]-x64` folder to the `publish` folder.
 
