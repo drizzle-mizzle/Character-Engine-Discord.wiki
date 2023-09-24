@@ -4,7 +4,7 @@
 ##### `ping` - pong
 
 ## 🎲 `/spawn` Commands
-###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
+###### ⚡Available only for the server owner and users who have a manager role.
 ##### `cai-character` - spawn character from CharacterAI
 ##### `chub-character` - spawn character from CharacterHub catalog
 ###### Notes for both above:
@@ -23,7 +23,7 @@
 ##### `jailbreak-prompt` - show current jailbreak prompts for the whole server or certain character
 
 ## 🎲 `/update` Commands
-###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
+###### ⚡Available only for the server owner and users who have a manager role.
 ##### `call-refix` - change call prefix
 ##### `messages-format` - change messages format
 ##### `jailbreak-prompt` - change jailbreak prompt
@@ -40,8 +40,6 @@
 ##### `set-temperature` - change responses temperature
 ##### `set-presence-penalty` - change responses presence penalty
 ##### `set-frequency-penalty` - change responses frequency penalty
-
-
 ##### `frequency-penalty` - number between -2.0 and 2.0; positive values penalize new tokens based on their existing frequency in the text so far, decreasing the model's likelihood to repeat the same line verbatim, default value is `0.9`, available only for OpenAI integrations
 ##### `presence-penalty` - number between -2.0 and 2.0; positive values penalize new tokens based on whether they appear in the text so far, increasing the model's likelihood to talk about new topics, default value is `0.9`, available only for OpenAI integrations 
 ##### `jailbreak-prompt` - change jailbreak prompt
@@ -49,7 +47,7 @@
 ##### `temperature` - the creativity of the answer; lower value - the answers are more logical, but less creative; higher value - the answers are more creative, but less logical, default value is `1.05`, available only for OpenAI integrations 
 
 ## 🎲 Other 'per-server' Commands
-###### ⚡Available only for the server owner and users who have a manager role that was set in the config file under `"discord_bot_manager_role"` label
+###### ⚡Available only for the server owner and users who have a manager role.
 ##### `delete-webhook` - delete certain character from this channel
 ##### `clear-server-webhooks` - delete all characters from this server
 ##### `clear-channel-webhooks` - delete all characters from this channel
@@ -71,7 +69,7 @@
 ##### `unblock-user` - as it says
 
 ## 🎲 `/admin` Commands
-###### ⚡Available only for the user whos ID is placed in the config file under `"hoster_discord_id"` label
+###### ⚡Available only for the actual bot owner.
 ##### `status` - system info
 ##### `list-servers` - show all servers where bot is currently in
 ##### `leave-all-servers` - as it says
