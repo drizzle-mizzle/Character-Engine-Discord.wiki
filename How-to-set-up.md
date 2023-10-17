@@ -1,5 +1,5 @@
 ### Option 1
-Simply join my [Discord server](https://discord.gg/JtVzgJ8Znh) and add the bot to your server.
+Simply join [`my Discord server`](https://discord.gg/JtVzgJ8Znh) and add the bot to your server.
 <h2>
 
 ### Option 2 - Host by yourself
