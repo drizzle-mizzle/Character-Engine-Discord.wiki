@@ -11,19 +11,19 @@
 ##### `"discord_logs_channel_id"` - Channel where bot will send notifications and errors; it has to be allowed to send messages there.
 ##### `"no_permission_file"` - Name of the gif or image file located in `storage` folder that will be displayed when user without manager role will try to execute command; set with `null` to disable.
 <h2>
-
 ##### `"rate_limit"` - Amount of interactions one user is allowed to do with the bot in one minute; better leave it as it is.
 ##### `"max_characters_per_channel"` - Characters per channel limit, can be only 15 or less, as Discord won't allow to create more than 15 webhooks in a single channel.
 <h2>
 
-##### `"use_character_ai"` - c.ai requires to use a very heavy PuppeteerSharp library, so it can be considered unneeded.
-##### `"character_ai_default_user_auth_token"` - Will be used on each server by default if owner won't specify his personal one.
-##### `"character_ai_default_plus_mode"` - Set with true if you have c.ai+ on your "default" account.
-##### `"puppeteer_browser_type"`
+##### `"use_character_ai"` - c.ai requires to use a very heavy `PuppeteerSharp` library, so it can be considered unneeded and disabled here.
 ##### `"puppeteer_browser_directory"` - Directory where bot will download browser into; better leave it as it is.
+  - ex. Linux: `"~/some_folder/chrome_browser_folder"`;
+  - ex. Windows (double slash required!!!): `"C:\\some_folder\\chrome_browser_folder"`.
 ##### `"puppeteer_browser_executable_path"` - Full path to the browser executable file, you better not touch it unless you REALLY need it.
+  - ex. Linux: `"~/some_folder/chrome_browser_folder/chrome"`;
+  - ex. Windows (double slash required!!!): `"C:\\some_folder\\chrome_browser_folder\\chrome.exe"`.
+
 <h2>
 
-##### `"open_ai_default_api_endpoint"` - OpenAI API endpoint that will be used on each server by default, can be set with reverse-proxy.
-##### `"open_ai_default_api_token"` - Will be used on each server by default if owner won't specify his personal one.
-##### `"open_ai_default_model"` - "gpt-3.5-turbo" / "gpt-4"
+##### `"default_jailbreak_prompt"` - jailbreak prompt that will be used for all (except unsupported integrations) characters by default
+##### `"default_messages_format"` - messages format template that will be used for all characters by default
